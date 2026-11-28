@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28 05:26:02 Asia/Taipei",
-  "data_date": "2026-11-28",
+  "generated_at": "2026-11-29 05:26:00 Asia/Taipei",
+  "data_date": "2026-11-29",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "FinMind TaiwanStockMonthRevenue / FinancialStatements / BalanceSheet",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "records": [
     {
       "ticker": "2330",

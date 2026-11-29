@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 05:26:00 Asia/Taipei",
-  "data_date": "2026-11-29",
+  "generated_at": "2026-11-30 05:25:53 Asia/Taipei",
+  "data_date": "2026-11-30",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX",
@@ -119,26 +119,26 @@
     {
       "theme_key": "markets",
       "title": "全球股市與風險情緒",
-      "summary": "全球股市與風險情緒出現 6 則相關訊號，重點新聞包含：法官維持曼達尼的紐約市租金凍結，挫敗了房東的反對；俄羅斯億萬富翁秘密持有 Tether 股份",
+      "summary": "全球股市與風險情緒出現 5 則相關訊號，重點新聞包含：國際財經新聞：ClearBridge Dividend Strategy Portfolios Q3 2026 Commentary；國際財經新聞：Unpaid internships erect barriers for the young. Ban them",
       "impact": "全球市場風險情緒會決定資金是否願意承接成長股與高本益比族群。",
       "watch": "觀察 VIX、Nasdaq、SOX、S&P 500 與台股電子成交比重。",
-      "count": 6
+      "count": 5
     },
     {
       "theme_key": "ai",
       "title": "AI 與半導體供應鏈",
-      "summary": "AI 與半導體供應鏈出現 6 則相關訊號，重點新聞包含：Jensen 回來了：5 隻人工智慧股票在 Nvidia 令人震驚的逆轉後有望飆升；Nvidia 公司：策略人工智慧技術領導者（納斯達克股票代碼：NVDA）",
+      "summary": "AI 與半導體供應鏈出現 4 則相關訊號，重點新聞包含：國際財經新聞：Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress；NVIDIA Corporation (NVDA.VI) 股價、新聞、報價和記錄",
       "impact": "直接影響 AI 伺服器、晶圓代工、散熱、電源與高速傳輸供應鏈，需用月營收與法人籌碼驗證。",
       "watch": "觀察台積電、AI 伺服器、散熱、電源與 PCB 族群是否量價同步，並確認月營收是否加速。",
-      "count": 6
+      "count": 4
     },
     {
-      "theme_key": "fx",
-      "title": "美元、匯率與資金流",
-      "summary": "美元、匯率與資金流出現 2 則相關訊號，重點新聞包含：美國黑色星期五線上支出成長 11%，達到 131 億美元新高 路透社；高盛前資訊長警告馬斯克（Elon Musk）的 SpaceX 股價可能因特斯拉合併而跌至 100 美元以下",
-      "impact": "美元與台幣走勢會影響外資動能、出口電子匯兌與原物料成本。",
-      "watch": "觀察美元/台幣、DXY、外資買賣超與電子權值股是否同步轉強或轉弱。",
-      "count": 2
+      "theme_key": "energy",
+      "title": "能源、原物料與航運",
+      "summary": "能源、原物料與航運出現 3 則相關訊號，重點新聞包含：國際財經新聞：Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June；國際財經新聞：OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+      "impact": "能源與原物料會影響通膨、運輸與部分製造成本，留意成本轉嫁能力。",
+      "watch": "觀察油價、航運報價、原物料價格與成本敏感產業的報價能力。",
+      "count": 3
     }
   ]
 }

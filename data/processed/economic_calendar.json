@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 05:26:00 Asia/Taipei",
-  "data_date": "2026-11-29",
+  "generated_at": "2026-11-30 05:25:53 Asia/Taipei",
+  "data_date": "2026-11-30",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "Official release schedule rules plus public calendar consensus where available; stale-event fallback disabled",
@@ -27,7 +27,7 @@
       "time": "每日收盤後",
       "country": "台灣",
       "event": "外資 / 投信 / 台指期 / 新台幣資金面更新",
-      "previous": "法人合計 -213.0 億; 外資台指期 -107,503 口（2026-11-27）; Put/Call 82.07%（2026-11-27）; USD/TWD 32.979",
+      "previous": "法人合計 -213.0 億; 外資台指期 -106,275 口（2026-11-26）; Put/Call 82.07%（2026-11-27）; USD/TWD 32.979",
       "forecast": "非未來事件；以每日收盤後實際資金流判讀",
       "importance": "高",
       "impact": "判斷權值股、電子股與 ETF 資金是否同向支持，與 72 小時事件分開解讀"

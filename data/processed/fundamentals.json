@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30 05:25:53 Asia/Taipei",
-  "data_date": "2026-11-30",
+  "generated_at": "2026-12-02 05:26:09 Asia/Taipei",
+  "data_date": "2026-12-02",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "FinMind TaiwanStockMonthRevenue / FinancialStatements / BalanceSheet",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "records": [
     {
       "ticker": "2330",
@@ -58,8 +58,8 @@
       "source": "FinMind",
       "latest_month_revenue_date": "2026-11-01",
       "latest_month_revenue": 12350757000,
-      "latest_quarter": "2026-06-30",
-      "eps": 4.27,
+      "latest_quarter": "2026-09-30",
+      "eps": 2.13,
       "gross_margin_pct": null,
       "operating_margin_pct": null,
       "roe_pct_annualized": null,

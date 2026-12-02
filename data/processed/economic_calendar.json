@@ -1,19 +1,10 @@
 {
-  "generated_at": "2026-12-02 05:26:09 Asia/Taipei",
-  "data_date": "2026-12-02",
+  "generated_at": "2026-12-03 05:25:59 Asia/Taipei",
+  "data_date": "2026-12-03",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "Official release schedule rules plus public calendar consensus where available; stale-event fallback disabled",
   "records": [
-    {
-      "time": "12/03 21:30 台北",
-      "country": "美國",
-      "event": "Initial Jobless Claims（初領失業金）",
-      "previous": "最近值： 189,000 人",
-      "forecast": "官方免費來源不提供一致市場共識；若第三方共識缺漏則不估算",
-      "importance": "中",
-      "impact": "就業降溫有利降息預期，但過度惡化會提高景氣風險"
-    },
     {
       "time": "12/03 23:00 台北",
       "country": "美國",
@@ -36,7 +27,7 @@
       "time": "每日收盤後",
       "country": "台灣",
       "event": "外資 / 投信 / 台指期 / 新台幣資金面更新",
-      "previous": "法人合計 +265.4 億; 外資台指期 -110,584 口（2026-12-01）; Put/Call 115.84%（2026-12-01）; USD/TWD 32.924",
+      "previous": "法人合計 -10.5 億; 外資台指期 -108,075 口（2026-12-02）; Put/Call 97.32%（2026-12-02）; USD/TWD 32.960",
       "forecast": "非未來事件；以每日收盤後實際資金流判讀",
       "importance": "高",
       "impact": "判斷權值股、電子股與 ETF 資金是否同向支持，與 72 小時事件分開解讀"

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 05:26:14 Asia/Taipei",
-  "data_date": "2026-12-10",
+  "generated_at": "2026-12-11 05:25:59 Asia/Taipei",
+  "data_date": "2026-12-11",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "Official release schedule rules plus public calendar consensus where available; stale-event fallback disabled",
@@ -15,19 +15,19 @@
       "impact": "事件視窗內沒有高衝擊公布時，重點改看已公布數據後的美債、美元與科技股反應"
     },
     {
-      "time": "未來 72 小時",
+      "time": "2026-12-11",
       "country": "台灣",
-      "event": "無固定重大總經或上市櫃月營收公布",
-      "previous": "不以過期月營收或過期法說會代替當前事件",
-      "forecast": "下一批定期重點：月營收每月 10 日前；出口、外銷訂單、工業生產、景氣燈號依官方日程更新",
-      "importance": "中",
-      "impact": "本區只顯示當前視窗內真正值得追蹤的事件；若無事件，投資判讀改看資金面與市場價格反應"
+      "event": "2330 台積電 重大公司事件追蹤",
+      "previous": "〈台股盤前要聞〉台積電11月營收5619億元寫同期高、技嘉回應AI伺服器轉運風波：合法合規、違規依法追究",
+      "forecast": "事件評分 90；近72小時；優先檢查公司公告、法說會逐字稿、財報與財測/展望。",
+      "importance": "高",
+      "impact": "影響核心持股、AI/半導體供應鏈、法人資金與 Stock Radar 分層；來源：鉅亨網"
     },
     {
       "time": "每日收盤後",
       "country": "台灣",
       "event": "外資 / 投信 / 台指期 / 新台幣資金面更新",
-      "previous": "法人合計 -353.4 億; 外資台指期 -97,463 口（2026-12-09）; Put/Call 90.92%（2026-12-09）; USD/TWD 32.996",
+      "previous": "法人合計 -69.1 億; 外資台指期 -100,001 口（2026-12-10）; Put/Call 87.72%（2026-12-10）; USD/TWD 33.054",
       "forecast": "非未來事件；以每日收盤後實際資金流判讀",
       "importance": "高",
       "impact": "判斷權值股、電子股與 ETF 資金是否同向支持，與 72 小時事件分開解讀"

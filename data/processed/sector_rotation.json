@@ -1,117 +1,117 @@
 {
-  "generated_at": "2026-12-10 05:26:14 Asia/Taipei",
-  "data_date": "2026-12-10",
+  "generated_at": "2026-12-11 05:25:59 Asia/Taipei",
+  "data_date": "2026-12-11",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX",
-  "date": "20261209",
+  "date": "20261210",
   "records": [
-    {
-      "sector": "通信網路",
-      "index_name": "通信網路類指數",
-      "close": 228.73,
-      "change_points": 7.46,
-      "change_pct": 3.37,
-      "stage": "強勢擴張",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "塑膠",
-      "index_name": "塑膠類指數",
-      "close": 379.43,
-      "change_points": 5.2,
-      "change_pct": 1.39,
-      "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "鋼鐵",
-      "index_name": "鋼鐵類指數",
-      "close": 112.76,
-      "change_points": 0.14,
-      "change_pct": -0.12,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
     {
       "sector": "生技醫療",
       "index_name": "生技醫療類指數",
-      "close": 87.5,
-      "change_points": 0.12,
-      "change_pct": -0.14,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "航運",
-      "index_name": "航運類指數",
-      "close": 206.13,
-      "change_points": 0.46,
-      "change_pct": -0.22,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "電腦及週邊設備",
-      "index_name": "電腦及週邊設備類指數",
-      "close": 360.26,
-      "change_points": 2.7,
-      "change_pct": -0.74,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "其他電子",
-      "index_name": "其他電子類指數",
-      "close": 216.34,
-      "change_points": 1.83,
-      "change_pct": -0.84,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "半導體",
-      "index_name": "半導體類指數",
-      "close": 1318.52,
-      "change_points": 13.11,
-      "change_pct": -0.98,
-      "stage": "整理偏弱",
+      "close": 90.55,
+      "change_points": 3.05,
+      "change_pct": 3.49,
+      "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "電機機械",
       "index_name": "電機機械類指數",
-      "close": 428.16,
-      "change_points": 4.83,
-      "change_pct": -1.12,
-      "stage": "整理偏弱",
+      "close": 439.79,
+      "change_points": 11.63,
+      "change_pct": 2.72,
+      "stage": "復甦偏多",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "金融保險",
-      "index_name": "金融保險類指數",
-      "close": 3045.9,
-      "change_points": 36.86,
-      "change_pct": -1.2,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "電子零組件",
-      "index_name": "電子零組件類指數",
-      "close": 610.15,
-      "change_points": 13.19,
-      "change_pct": -2.12,
-      "stage": "降溫警戒",
+      "sector": "塑膠",
+      "index_name": "塑膠類指數",
+      "close": 389.17,
+      "change_points": 9.74,
+      "change_pct": 2.57,
+      "stage": "復甦偏多",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "油電燃氣",
       "index_name": "油電燃氣類指數",
-      "close": 108.45,
-      "change_points": 4.38,
-      "change_pct": -3.88,
-      "stage": "降溫警戒",
+      "close": 111.2,
+      "change_points": 2.75,
+      "change_pct": 2.54,
+      "stage": "復甦偏多",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "電子零組件",
+      "index_name": "電子零組件類指數",
+      "close": 617.7,
+      "change_points": 7.55,
+      "change_pct": 1.24,
+      "stage": "復甦偏多",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "通信網路",
+      "index_name": "通信網路類指數",
+      "close": 231.32,
+      "change_points": 2.59,
+      "change_pct": 1.13,
+      "stage": "復甦偏多",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "金融保險",
+      "index_name": "金融保險類指數",
+      "close": 3074.86,
+      "change_points": 28.96,
+      "change_pct": 0.95,
+      "stage": "中性整理",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "鋼鐵",
+      "index_name": "鋼鐵類指數",
+      "close": 113.82,
+      "change_points": 1.06,
+      "change_pct": 0.94,
+      "stage": "中性整理",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "航運",
+      "index_name": "航運類指數",
+      "close": 207.03,
+      "change_points": 0.9,
+      "change_pct": 0.44,
+      "stage": "中性整理",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "半導體",
+      "index_name": "半導體類指數",
+      "close": 1322.0,
+      "change_points": 3.48,
+      "change_pct": 0.26,
+      "stage": "中性整理",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "電腦及週邊設備",
+      "index_name": "電腦及週邊設備類指數",
+      "close": 360.88,
+      "change_points": 0.62,
+      "change_pct": 0.17,
+      "stage": "中性整理",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "其他電子",
+      "index_name": "其他電子類指數",
+      "close": 215.82,
+      "change_points": 0.52,
+      "change_pct": -0.24,
+      "stage": "整理偏弱",
       "source": "TWSE MI_INDEX"
     }
   ],
@@ -119,26 +119,26 @@
     {
       "theme_key": "ai",
       "title": "AI 與半導體供應鏈",
-      "summary": "AI 與半導體供應鏈出現 8 則相關訊號，重點新聞包含：國際財經新聞：S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap；國際財經新聞：Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "summary": "AI 與半導體供應鏈出現 10 則相關訊號，重點新聞包含：國際財經新聞：Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes；國際財經新聞：Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
       "impact": "直接影響 AI 伺服器、晶圓代工、散熱、電源與高速傳輸供應鏈，需用月營收與法人籌碼驗證。",
       "watch": "觀察台積電、AI 伺服器、散熱、電源與 PCB 族群是否量價同步，並確認月營收是否加速。",
-      "count": 8
-    },
-    {
-      "theme_key": "markets",
-      "title": "全球股市與風險情緒",
-      "summary": "全球股市與風險情緒出現 4 則相關訊號，重點新聞包含：國際財經新聞：Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock；國際財經新聞：NYC Mayor Mamdani Tackles Street Homelessness After Complaints Over Encampments",
-      "impact": "全球市場風險情緒會決定資金是否願意承接成長股與高本益比族群。",
-      "watch": "觀察 VIX、Nasdaq、SOX、S&P 500 與台股電子成交比重。",
-      "count": 4
+      "count": 10
     },
     {
       "theme_key": "rates",
       "title": "利率、通膨與估值",
-      "summary": "利率、通膨與估值出現 4 則相關訊號，重點新聞包含：國際財經新聞：Wall Street loses ground after Fed raises rates, flags more hikes；國際財經新聞：Fed unanimously raises rates; Treasury yields pull back By Reuters",
+      "summary": "利率、通膨與估值出現 5 則相關訊號，重點新聞包含：國際財經新聞：Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back；國際財經新聞：European shares extend fall as U.S. CPI fails to blunt hawkish Fed",
       "impact": "利率變化會改變高估值成長股折現率，也影響金融、債券與美元方向。",
       "watch": "觀察美債 10Y、FedWatch、美元指數與高估值科技股的同向或背離。",
-      "count": 4
+      "count": 5
+    },
+    {
+      "theme_key": "energy",
+      "title": "能源、原物料與航運",
+      "summary": "能源、原物料與航運出現 1 則相關訊號，重點新聞包含：國際財經新聞：Gold set for biggest intraday drop in over one month as Fed outlook weighs",
+      "impact": "能源與原物料會影響通膨、運輸與部分製造成本，留意成本轉嫁能力。",
+      "watch": "觀察油價、航運報價、原物料價格與成本敏感產業的報價能力。",
+      "count": 1
     }
   ]
 }

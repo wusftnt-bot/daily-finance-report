@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-14 05:26:06 Asia/Taipei",
-  "data_date": "2026-12-14",
+  "generated_at": "2026-12-15 05:26:09 Asia/Taipei",
+  "data_date": "2026-12-15",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TAIFEX",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "records": [
     {
       "dataset": "foreign_taiex_futures_net_position",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "contract": "TXF",
       "investor": "foreign",
-      "trading_long_lots": 100156,
-      "trading_short_lots": 96770,
-      "trading_net_lots": 3386,
-      "open_interest_long_lots": 11818,
-      "open_interest_short_lots": 108471,
-      "open_interest_net_lots": -96653,
-      "source_url": "https://www.taifex.com.tw/cht/3/futContractsDate?queryType=1&doQuery=1&dateaddcnt=&queryDate=2026%2F12%2F11&commodityId=TXF"
+      "trading_long_lots": 130666,
+      "trading_short_lots": 127215,
+      "trading_net_lots": 3451,
+      "open_interest_long_lots": 13603,
+      "open_interest_short_lots": 105535,
+      "open_interest_net_lots": -91932,
+      "source_url": "https://www.taifex.com.tw/cht/3/futContractsDate?queryType=1&doQuery=1&dateaddcnt=&queryDate=2026%2F12%2F14&commodityId=TXF"
     },
     {
       "dataset": "txo_put_call_ratio",
-      "date": "2026-12-11",
-      "put_volume": 324847,
-      "call_volume": 387129,
-      "put_call_volume_ratio": 83.91,
-      "put_open_interest": 62493,
-      "call_open_interest": 112104,
-      "put_call_open_interest_ratio": 55.75,
-      "source_url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F11&queryEndDate=2026%2F12%2F11"
+      "date": "2026-12-14",
+      "put_volume": 125073,
+      "call_volume": 111136,
+      "put_call_volume_ratio": 112.54,
+      "put_open_interest": 84977,
+      "call_open_interest": 140068,
+      "put_call_open_interest_ratio": 60.67,
+      "source_url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F14&queryEndDate=2026%2F12%2F14"
     }
   ]
 }

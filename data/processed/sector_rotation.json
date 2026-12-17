@@ -1,117 +1,117 @@
 {
-  "generated_at": "2026-12-17 05:26:20 Asia/Taipei",
-  "data_date": "2026-12-17",
+  "generated_at": "2026-12-18 05:25:58 Asia/Taipei",
+  "data_date": "2026-12-18",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX",
-  "date": "20261216",
+  "date": "20261217",
   "records": [
     {
-      "sector": "電子零組件",
-      "index_name": "電子零組件類指數",
-      "close": 564.86,
-      "change_points": 25.82,
-      "change_pct": 4.79,
+      "sector": "塑膠",
+      "index_name": "塑膠類指數",
+      "close": 348.33,
+      "change_points": 25.5,
+      "change_pct": 7.9,
       "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "電腦及週邊設備",
-      "index_name": "電腦及週邊設備類指數",
-      "close": 348.48,
-      "change_points": 15.03,
-      "change_pct": 4.51,
+      "sector": "電子零組件",
+      "index_name": "電子零組件類指數",
+      "close": 605.08,
+      "change_points": 40.22,
+      "change_pct": 7.12,
       "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "電機機械",
       "index_name": "電機機械類指數",
-      "close": 419.54,
-      "change_points": 15.53,
-      "change_pct": 3.84,
+      "close": 445.51,
+      "change_points": 25.97,
+      "change_pct": 6.19,
       "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "塑膠",
-      "index_name": "塑膠類指數",
-      "close": 322.83,
-      "change_points": 11.84,
-      "change_pct": 3.81,
+      "sector": "油電燃氣",
+      "index_name": "油電燃氣類指數",
+      "close": 100.73,
+      "change_points": 5.35,
+      "change_pct": 5.61,
+      "stage": "強勢擴張",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "電腦及週邊設備",
+      "index_name": "電腦及週邊設備類指數",
+      "close": 363.98,
+      "change_points": 15.5,
+      "change_pct": 4.45,
+      "stage": "強勢擴張",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "生技醫療",
+      "index_name": "生技醫療類指數",
+      "close": 89.3,
+      "change_points": 3.4,
+      "change_pct": 3.96,
+      "stage": "強勢擴張",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "半導體",
+      "index_name": "半導體類指數",
+      "close": 1305.1,
+      "change_points": 46.61,
+      "change_pct": 3.7,
+      "stage": "強勢擴張",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "航運",
+      "index_name": "航運類指數",
+      "close": 205.49,
+      "change_points": 6.62,
+      "change_pct": 3.33,
       "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "其他電子",
       "index_name": "其他電子類指數",
-      "close": 206.44,
-      "change_points": 4.94,
-      "change_pct": 2.45,
-      "stage": "復甦偏多",
+      "close": 212.81,
+      "change_points": 6.37,
+      "change_pct": 3.09,
+      "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "通信網路",
       "index_name": "通信網路類指數",
-      "close": 233.49,
-      "change_points": 4.92,
-      "change_pct": 2.15,
+      "close": 238.27,
+      "change_points": 4.78,
+      "change_pct": 2.05,
       "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "半導體",
-      "index_name": "半導體類指數",
-      "close": 1258.49,
-      "change_points": 23.78,
-      "change_pct": 1.93,
-      "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "生技醫療",
-      "index_name": "生技醫療類指數",
-      "close": 85.9,
-      "change_points": 0.79,
-      "change_pct": 0.93,
-      "stage": "中性整理",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "鋼鐵",
-      "index_name": "鋼鐵類指數",
-      "close": 109.5,
-      "change_points": 0.33,
-      "change_pct": 0.3,
-      "stage": "中性整理",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "金融保險",
       "index_name": "金融保險類指數",
-      "close": 2911.88,
-      "change_points": 8.58,
-      "change_pct": 0.3,
-      "stage": "中性整理",
+      "close": 2971.07,
+      "change_points": 59.19,
+      "change_pct": 2.03,
+      "stage": "復甦偏多",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "油電燃氣",
-      "index_name": "油電燃氣類指數",
-      "close": 95.38,
-      "change_points": 0.59,
-      "change_pct": -0.61,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "航運",
-      "index_name": "航運類指數",
-      "close": 198.87,
-      "change_points": 2.01,
-      "change_pct": -1.0,
-      "stage": "整理偏弱",
+      "sector": "鋼鐵",
+      "index_name": "鋼鐵類指數",
+      "close": 111.62,
+      "change_points": 2.12,
+      "change_pct": 1.94,
+      "stage": "復甦偏多",
       "source": "TWSE MI_INDEX"
     }
   ],
@@ -119,26 +119,26 @@
     {
       "theme_key": "ai",
       "title": "AI 與半導體供應鏈",
-      "summary": "AI 與半導體供應鏈出現 6 則相關訊號，重點新聞包含：國際財經新聞：$200 million worth of Nvidia chips found in stolen tractor-trailers in California；國際財經新聞：Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Sto",
+      "summary": "AI 與半導體供應鏈出現 9 則相關訊號，重點新聞包含：國際財經新聞：Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar；國際財經新聞：Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
       "impact": "直接影響 AI 伺服器、晶圓代工、散熱、電源與高速傳輸供應鏈，需用月營收與法人籌碼驗證。",
       "watch": "觀察台積電、AI 伺服器、散熱、電源與 PCB 族群是否量價同步，並確認月營收是否加速。",
-      "count": 6
+      "count": 9
     },
     {
       "theme_key": "markets",
       "title": "全球股市與風險情緒",
-      "summary": "全球股市與風險情緒出現 4 則相關訊號，重點新聞包含：國際財經新聞：Sandisk: The Market Is Pricing In Too Much Damage (NASDAQ:SNDK)；國際財經新聞：The world in brief: Trump suggests Zelensky should go; Russia and Ukraine swap prisoners",
+      "summary": "全球股市與風險情緒出現 7 則相關訊號，重點新聞包含：國際財經新聞：European shares rebound as tech, commodity stocks gain; ECB raises rates；國際財經新聞：Nasdaq rises more than 3% as U.S. stocks fight to sustain a December rally (COMP:IND)",
       "impact": "全球市場風險情緒會決定資金是否願意承接成長股與高本益比族群。",
       "watch": "觀察 VIX、Nasdaq、SOX、S&P 500 與台股電子成交比重。",
-      "count": 4
+      "count": 7
     },
     {
-      "theme_key": "fx",
-      "title": "美元、匯率與資金流",
-      "summary": "美元、匯率與資金流出現 2 則相關訊號，重點新聞包含：新興市場光環褪色！Fed鷹派嚇跑外資 債券基金5周失血242億美元 創疫情以來最快；盤中速報 - 德州儀器(TXN-US)大漲5.02%，報272.04美元",
-      "impact": "美元與台幣走勢會影響外資動能、出口電子匯兌與原物料成本。",
-      "watch": "觀察美元/台幣、DXY、外資買賣超與電子權值股是否同步轉強或轉弱。",
-      "count": 2
+      "theme_key": "energy",
+      "title": "能源、原物料與航運",
+      "summary": "能源、原物料與航運出現 1 則相關訊號，重點新聞包含：國際財經新聞：Oil Extends Rally as Iran Steps Up Attacks on Shipping",
+      "impact": "能源與原物料會影響通膨、運輸與部分製造成本，留意成本轉嫁能力。",
+      "watch": "觀察油價、航運報價、原物料價格與成本敏感產業的報價能力。",
+      "count": 1
     }
   ]
 }

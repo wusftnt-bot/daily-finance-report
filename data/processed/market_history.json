@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-22 05:26:02 Asia/Taipei",
-  "data_date": "2026-12-22",
+  "generated_at": "2026-12-23 05:26:09 Asia/Taipei",
+  "data_date": "2026-12-23",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "Generated market_summary history",
   "records": [
-    {
-      "date": "2026-11-07",
-      "score": 51,
-      "status": "黃燈警戒"
-    },
     {
       "date": "2026-11-08",
       "score": 51,
@@ -228,6 +223,11 @@
     {
       "date": "2026-12-22",
       "score": 66,
+      "status": "中性偏多"
+    },
+    {
+      "date": "2026-12-23",
+      "score": 58,
       "status": "中性偏多"
     }
   ]

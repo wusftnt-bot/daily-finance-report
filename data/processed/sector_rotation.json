@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-23 05:26:09 Asia/Taipei",
-  "data_date": "2026-12-23",
+  "generated_at": "2026-12-24 05:26:04 Asia/Taipei",
+  "data_date": "2026-12-24",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX",
-  "date": "20261222",
+  "date": "20261223",
   "records": [
     {
       "sector": "生技醫療",
       "index_name": "生技醫療類指數",
-      "close": 91.84,
-      "change_points": 0.91,
-      "change_pct": 1.0,
-      "stage": "復甦偏多",
+      "close": 95.84,
+      "change_points": 4.0,
+      "change_pct": 4.36,
+      "stage": "強勢擴張",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "油電燃氣",
       "index_name": "油電燃氣類指數",
-      "close": 100.21,
-      "change_points": 0.91,
-      "change_pct": 0.92,
-      "stage": "中性整理",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "電機機械",
-      "index_name": "電機機械類指數",
-      "close": 475.01,
-      "change_points": 2.06,
-      "change_pct": 0.44,
-      "stage": "中性整理",
+      "close": 101.75,
+      "change_points": 1.54,
+      "change_pct": 1.54,
+      "stage": "復甦偏多",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "鋼鐵",
       "index_name": "鋼鐵類指數",
-      "close": 112.98,
-      "change_points": 0.06,
-      "change_pct": -0.05,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "航運",
-      "index_name": "航運類指數",
-      "close": 212.09,
-      "change_points": 0.45,
-      "change_pct": -0.21,
+      "close": 112.67,
+      "change_points": 0.31,
+      "change_pct": -0.27,
       "stage": "整理偏弱",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "金融保險",
       "index_name": "金融保險類指數",
-      "close": 2946.08,
-      "change_points": 50.02,
-      "change_pct": -1.67,
+      "close": 2916.65,
+      "change_points": 29.43,
+      "change_pct": -1.0,
       "stage": "整理偏弱",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "其他電子",
-      "index_name": "其他電子類指數",
-      "close": 218.35,
-      "change_points": 3.84,
-      "change_pct": -1.73,
+      "sector": "航運",
+      "index_name": "航運類指數",
+      "close": 208.88,
+      "change_points": 3.21,
+      "change_pct": -1.51,
       "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "塑膠",
+      "index_name": "塑膠類指數",
+      "close": 315.5,
+      "change_points": 7.84,
+      "change_pct": -2.42,
+      "stage": "降溫警戒",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "電腦及週邊設備",
       "index_name": "電腦及週邊設備類指數",
-      "close": 375.55,
-      "change_points": 7.39,
-      "change_pct": -1.93,
-      "stage": "整理偏弱",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "半導體",
-      "index_name": "半導體類指數",
-      "close": 1333.76,
-      "change_points": 30.42,
-      "change_pct": -2.23,
+      "close": 364.51,
+      "change_points": 11.04,
+      "change_pct": -2.94,
       "stage": "降溫警戒",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "通信網路",
       "index_name": "通信網路類指數",
-      "close": 235.41,
-      "change_points": 6.31,
-      "change_pct": -2.61,
+      "close": 227.01,
+      "change_points": 8.4,
+      "change_pct": -3.57,
       "stage": "降溫警戒",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "塑膠",
-      "index_name": "塑膠類指數",
-      "close": 323.34,
-      "change_points": 14.22,
-      "change_pct": -4.21,
+      "sector": "其他電子",
+      "index_name": "其他電子類指數",
+      "close": 210.27,
+      "change_points": 8.08,
+      "change_pct": -3.7,
+      "stage": "降溫警戒",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "半導體",
+      "index_name": "半導體類指數",
+      "close": 1278.45,
+      "change_points": 55.31,
+      "change_pct": -4.15,
+      "stage": "降溫警戒",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "電機機械",
+      "index_name": "電機機械類指數",
+      "close": 452.85,
+      "change_points": 22.16,
+      "change_pct": -4.67,
       "stage": "降溫警戒",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "電子零組件",
       "index_name": "電子零組件類指數",
-      "close": 571.64,
-      "change_points": 30.61,
-      "change_pct": -5.08,
+      "close": 531.88,
+      "change_points": 39.76,
+      "change_pct": -6.96,
       "stage": "降溫警戒",
       "source": "TWSE MI_INDEX"
     }
@@ -119,26 +119,26 @@
     {
       "theme_key": "ai",
       "title": "AI 與半導體供應鏈",
-      "summary": "AI 與半導體供應鏈出現 10 則相關訊號，重點新聞包含：國際財經新聞：Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices；國際財經新聞：Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+      "summary": "AI 與半導體供應鏈出現 7 則相關訊號，重點新聞包含：ASML 計劃遊說反對針對 Nvidia 的美國 AI 晶片法案；微軟：OpenAI 的問題就是你的機會（NASDAQ：MSFT）",
       "impact": "直接影響 AI 伺服器、晶圓代工、散熱、電源與高速傳輸供應鏈，需用月營收與法人籌碼驗證。",
       "watch": "觀察台積電、AI 伺服器、散熱、電源與 PCB 族群是否量價同步，並確認月營收是否加速。",
-      "count": 10
+      "count": 7
     },
     {
-      "theme_key": "geopolitics",
-      "title": "地緣政治與政策風險",
-      "summary": "地緣政治與政策風險出現 3 則相關訊號，重點新聞包含：國際財經新聞：Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit；國際財經新聞：The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "impact": "政策與地緣風險容易造成短線避險與供應鏈重估，追價需更嚴格。",
-      "watch": "觀察避險資產、油價、美元與供應鏈受影響族群是否出現異常波動。",
-      "count": 3
+      "theme_key": "rates",
+      "title": "利率、通膨與估值",
+      "summary": "利率、通膨與估值出現 4 則相關訊號，重點新聞包含：英偉達股價收高，但因通膨數據引發謹慎，交易波動較大；隨著主要通膨數據降溫、英偉達復甦，美國股市上漲",
+      "impact": "利率變化會改變高估值成長股折現率，也影響金融、債券與美元方向。",
+      "watch": "觀察美債 10Y、FedWatch、美元指數與高估值科技股的同向或背離。",
+      "count": 4
     },
     {
       "theme_key": "markets",
       "title": "全球股市與風險情緒",
-      "summary": "全球股市與風險情緒出現 2 則相關訊號，重點新聞包含：國際財經新聞：Gilead shares gain as FDA approves CAR-T therapy for blood cancer By Reuters；國際財經新聞：FTSE 100: Stocks close up despite mining drag; GDP revised down",
+      "summary": "全球股市與風險情緒出現 4 則相關訊號，重點新聞包含：華爾街在本週最後一個全日交易中走高；SpaceX 承認限制烏克蘭無人機部隊",
       "impact": "全球市場風險情緒會決定資金是否願意承接成長股與高本益比族群。",
       "watch": "觀察 VIX、Nasdaq、SOX、S&P 500 與台股電子成交比重。",
-      "count": 2
+      "count": 4
     }
   ]
 }

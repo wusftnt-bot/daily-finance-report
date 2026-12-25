@@ -1,34 +1,9 @@
 {
-  "generated_at": "2026-12-25 05:26:08 Asia/Taipei",
-  "data_date": "2026-12-25",
+  "generated_at": "2026-12-26 05:26:17 Asia/Taipei",
+  "data_date": "2026-12-26",
   "timezone": "Asia/Taipei",
-  "status": "ok",
+  "status": "failed",
   "source": "TAIFEX",
-  "date": "2026-12-24",
-  "records": [
-    {
-      "dataset": "foreign_taiex_futures_net_position",
-      "date": "2026-12-24",
-      "contract": "TXF",
-      "investor": "foreign",
-      "trading_long_lots": 50158,
-      "trading_short_lots": 51625,
-      "trading_net_lots": -1467,
-      "open_interest_long_lots": 6071,
-      "open_interest_short_lots": 105555,
-      "open_interest_net_lots": -99484,
-      "source_url": "https://www.taifex.com.tw/cht/3/futContractsDate?queryType=1&doQuery=1&dateaddcnt=&queryDate=2026%2F12%2F24&commodityId=TXF"
-    },
-    {
-      "dataset": "txo_put_call_ratio",
-      "date": "2026-12-24",
-      "put_volume": 133483,
-      "call_volume": 106583,
-      "put_call_volume_ratio": 125.24,
-      "put_open_interest": 57700,
-      "call_open_interest": 96253,
-      "put_call_open_interest_ratio": 59.95,
-      "source_url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F24&queryEndDate=2026%2F12%2F24"
-    }
-  ]
+  "date": null,
+  "records": []
 }

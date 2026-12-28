@@ -1,117 +1,117 @@
 {
-  "generated_at": "2026-12-28 05:26:06 Asia/Taipei",
-  "data_date": "2026-12-28",
+  "generated_at": "2026-12-29 05:56:11 Asia/Taipei",
+  "data_date": "2026-12-29",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX",
-  "date": "20261224",
+  "date": "20261228",
   "records": [
     {
       "sector": "電子零組件",
       "index_name": "電子零組件類指數",
-      "close": 553.95,
-      "change_points": 22.07,
-      "change_pct": 4.15,
-      "stage": "強勢擴張",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "電腦及週邊設備",
-      "index_name": "電腦及週邊設備類指數",
-      "close": 377.27,
-      "change_points": 12.76,
-      "change_pct": 3.5,
-      "stage": "強勢擴張",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "其他電子",
-      "index_name": "其他電子類指數",
-      "close": 215.05,
-      "change_points": 4.78,
-      "change_pct": 2.27,
-      "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "半導體",
-      "index_name": "半導體類指數",
-      "close": 1306.13,
-      "change_points": 27.68,
-      "change_pct": 2.17,
-      "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "油電燃氣",
-      "index_name": "油電燃氣類指數",
-      "close": 103.74,
-      "change_points": 1.99,
-      "change_pct": 1.96,
-      "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "電機機械",
-      "index_name": "電機機械類指數",
-      "close": 461.41,
-      "change_points": 8.56,
-      "change_pct": 1.89,
-      "stage": "復甦偏多",
+      "close": 555.44,
+      "change_points": 1.49,
+      "change_pct": 0.27,
+      "stage": "中性整理",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "通信網路",
       "index_name": "通信網路類指數",
-      "close": 230.47,
-      "change_points": 3.46,
-      "change_pct": 1.52,
-      "stage": "復甦偏多",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "金融保險",
-      "index_name": "金融保險類指數",
-      "close": 2940.92,
-      "change_points": 24.27,
-      "change_pct": 0.83,
+      "close": 230.79,
+      "change_points": 0.32,
+      "change_pct": 0.14,
       "stage": "中性整理",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "塑膠",
-      "index_name": "塑膠類指數",
-      "close": 316.97,
-      "change_points": 1.47,
-      "change_pct": 0.47,
-      "stage": "中性整理",
+      "sector": "電腦及週邊設備",
+      "index_name": "電腦及週邊設備類指數",
+      "close": 376.83,
+      "change_points": 0.44,
+      "change_pct": -0.12,
+      "stage": "整理偏弱",
       "source": "TWSE MI_INDEX"
     },
     {
-      "sector": "鋼鐵",
-      "index_name": "鋼鐵類指數",
-      "close": 112.82,
-      "change_points": 0.15,
-      "change_pct": 0.13,
-      "stage": "中性整理",
-      "source": "TWSE MI_INDEX"
-    },
-    {
-      "sector": "生技醫療",
-      "index_name": "生技醫療類指數",
-      "close": 95.94,
-      "change_points": 0.1,
-      "change_pct": 0.1,
-      "stage": "中性整理",
+      "sector": "半導體",
+      "index_name": "半導體類指數",
+      "close": 1301.71,
+      "change_points": 4.42,
+      "change_pct": -0.34,
+      "stage": "整理偏弱",
       "source": "TWSE MI_INDEX"
     },
     {
       "sector": "航運",
       "index_name": "航運類指數",
-      "close": 208.87,
-      "change_points": 0.01,
-      "change_pct": null,
-      "stage": "待更新",
+      "close": 207.87,
+      "change_points": 1.0,
+      "change_pct": -0.48,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "其他電子",
+      "index_name": "其他電子類指數",
+      "close": 213.73,
+      "change_points": 1.32,
+      "change_pct": -0.61,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "鋼鐵",
+      "index_name": "鋼鐵類指數",
+      "close": 111.97,
+      "change_points": 0.85,
+      "change_pct": -0.75,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "電機機械",
+      "index_name": "電機機械類指數",
+      "close": 455.09,
+      "change_points": 6.32,
+      "change_pct": -1.37,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "塑膠",
+      "index_name": "塑膠類指數",
+      "close": 312.58,
+      "change_points": 4.39,
+      "change_pct": -1.38,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "金融保險",
+      "index_name": "金融保險類指數",
+      "close": 2897.21,
+      "change_points": 43.71,
+      "change_pct": -1.49,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "生技醫療",
+      "index_name": "生技醫療類指數",
+      "close": 94.27,
+      "change_points": 1.67,
+      "change_pct": -1.74,
+      "stage": "整理偏弱",
+      "source": "TWSE MI_INDEX"
+    },
+    {
+      "sector": "油電燃氣",
+      "index_name": "油電燃氣類指數",
+      "close": 99.94,
+      "change_points": 3.8,
+      "change_pct": -3.66,
+      "stage": "降溫警戒",
       "source": "TWSE MI_INDEX"
     }
   ],
@@ -119,25 +119,25 @@
     {
       "theme_key": "ai",
       "title": "AI 與半導體供應鏈",
-      "summary": "AI 與半導體供應鏈出現 8 則相關訊號，重點新聞包含：國際財經新聞：Bloomberg: Anthropic in talks for roughly $17 billion in debt to buy Nvidia chips；預測：英偉達的下一個成長篇章可能比其第一次人工智慧熱潮更大",
+      "summary": "AI 與半導體供應鏈出現 10 則相關訊號，重點新聞包含：中國AI：2027年溫斯頓邱吉爾能教DeepSeek什麼？；Nvidia 可能是一個螺旋彈簧。以下是 Mike Khouw 的交易方式",
       "impact": "直接影響 AI 伺服器、晶圓代工、散熱、電源與高速傳輸供應鏈，需用月營收與法人籌碼驗證。",
       "watch": "觀察台積電、AI 伺服器、散熱、電源與 PCB 族群是否量價同步，並確認月營收是否加速。",
-      "count": 8
+      "count": 10
     },
     {
       "theme_key": "markets",
       "title": "全球股市與風險情緒",
-      "summary": "全球股市與風險情緒出現 7 則相關訊號，重點新聞包含：被殺的紐約廚師梁傑的家人返回廣東告訴年邁的母親；本周美國股市：華爾街連續第二週上漲——聖誕老人漲勢會再延續一周嗎？",
+      "summary": "全球股市與風險情緒出現 4 則相關訊號，重點新聞包含：美國攻擊古巴後郵輪和航空公司股票下跌；一檔小型股到 2030 年可能會跑贏標普 500 指數",
       "impact": "全球市場風險情緒會決定資金是否願意承接成長股與高本益比族群。",
       "watch": "觀察 VIX、Nasdaq、SOX、S&P 500 與台股電子成交比重。",
-      "count": 7
+      "count": 4
     },
     {
-      "theme_key": "geopolitics",
-      "title": "地緣政治與政策風險",
-      "summary": "地緣政治與政策風險出現 2 則相關訊號，重點新聞包含：【MM一週盤前】中美貿易休戰延長半年，本週關注聯準會會議紀要！；中東緊張局勢加劇，以色列殺死真主黨指揮官",
-      "impact": "政策與地緣風險容易造成短線避險與供應鏈重估，追價需更嚴格。",
-      "watch": "觀察避險資產、油價、美元與供應鏈受影響族群是否出現異常波動。",
+      "theme_key": "energy",
+      "title": "能源、原物料與航運",
+      "summary": "能源、原物料與航運出現 2 則相關訊號，重點新聞包含：在美國與伊朗談判的希望下，石油買家的入場價格可降低 3 美元；隨著能源股和防禦股上漲，歐洲股市今年最後一周開盤走高",
+      "impact": "能源與原物料會影響通膨、運輸與部分製造成本，留意成本轉嫁能力。",
+      "watch": "觀察油價、航運報價、原物料價格與成本敏感產業的報價能力。",
       "count": 2
     }
   ]

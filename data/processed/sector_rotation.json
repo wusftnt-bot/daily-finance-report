@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 05:25:55 Asia/Taipei",
-  "data_date": "2027-01-01",
+  "generated_at": "2027-01-02 05:56:10 Asia/Taipei",
+  "data_date": "2027-01-02",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX",
@@ -119,26 +119,26 @@
     {
       "theme_key": "markets",
       "title": "全球股市與風險情緒",
-      "summary": "全球股市與風險情緒出現 6 則相關訊號，重點新聞包含：投資人 Dan Niles 在 2027 年看好這四隻股票，並且看好現金。這就是為什麼；今天的革命| 2027 年 1 月 2 日",
+      "summary": "全球股市與風險情緒出現 8 則相關訊號，重點新聞包含：國際財經新聞：Wall Street ends 2026 with annual gains despite fourth straight daily fall；國際財經新聞：Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
       "impact": "全球市場風險情緒會決定資金是否願意承接成長股與高本益比族群。",
       "watch": "觀察 VIX、Nasdaq、SOX、S&P 500 與台股電子成交比重。",
-      "count": 6
-    },
-    {
-      "theme_key": "energy",
-      "title": "能源、原物料與航運",
-      "summary": "能源、原物料與航運出現 4 則相關訊號，重點新聞包含：2026年石油漲幅居前，貴金屬受挫；石油預示風險，新興股將連續第四年上漲",
-      "impact": "能源與原物料會影響通膨、運輸與部分製造成本，留意成本轉嫁能力。",
-      "watch": "觀察油價、航運報價、原物料價格與成本敏感產業的報價能力。",
-      "count": 4
+      "count": 8
     },
     {
       "theme_key": "ai",
       "title": "AI 與半導體供應鏈",
-      "summary": "AI 與半導體供應鏈出現 4 則相關訊號，重點新聞包含：超越 Nvidia 和 Anthropic：2027 年值得關注的 6 隻股票；Groq 尋求駁回 200 億美元 Nvidia 授權協議的員工訴訟",
+      "summary": "AI 與半導體供應鏈出現 4 則相關訊號，重點新聞包含：國際財經新聞：Memory Demand Still Points To A Strong 2027 For Chips (NASDAQ:SMH)；國際財經新聞：AMD Stock Rose Over 120% in 2026: Can High Growth Drive Shares to New Highs in 2027?",
       "impact": "直接影響 AI 伺服器、晶圓代工、散熱、電源與高速傳輸供應鏈，需用月營收與法人籌碼驗證。",
       "watch": "觀察台積電、AI 伺服器、散熱、電源與 PCB 族群是否量價同步，並確認月營收是否加速。",
       "count": 4
+    },
+    {
+      "theme_key": "rates",
+      "title": "利率、通膨與估值",
+      "summary": "利率、通膨與估值出現 2 則相關訊號，重點新聞包含：國際財經新聞：We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni；瑞士-下次央行利率決議升息機率-預測市場隱含預估| 數據",
+      "impact": "利率變化會改變高估值成長股折現率，也影響金融、債券與美元方向。",
+      "watch": "觀察美債 10Y、FedWatch、美元指數與高估值科技股的同向或背離。",
+      "count": 2
     }
   ]
 }

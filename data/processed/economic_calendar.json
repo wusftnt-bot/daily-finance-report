@@ -1,33 +1,33 @@
 {
-  "generated_at": "2027-01-01 05:25:55 Asia/Taipei",
-  "data_date": "2027-01-01",
+  "generated_at": "2027-01-02 05:56:10 Asia/Taipei",
+  "data_date": "2027-01-02",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "Official release schedule rules plus public calendar consensus where available; stale-event fallback disabled",
   "records": [
     {
-      "time": "01/01 23:00 台北",
+      "time": "未來 72 小時",
       "country": "美國",
-      "event": "ISM Manufacturing PMI / New Orders",
-      "previous": "新訂單最近值： 56.00 指數",
-      "forecast": "官方免費來源不提供一致市場共識；公布後回填實際值與 Surprise",
-      "importance": "高",
-      "impact": "製造業新訂單直接影響半導體、工業與 AI 供應鏈需求判讀"
+      "event": "無重大官方總經定期公布",
+      "previous": "不以零售銷售、初領失業金或 ISM 舊值代替未來事件",
+      "forecast": "下一個已知排程：01/05 23:00 台北 ISM Services PMI",
+      "importance": "中",
+      "impact": "事件視窗內沒有高衝擊公布時，重點改看已公布數據後的美債、美元與科技股反應"
     },
     {
-      "time": "未來 72 小時",
+      "time": "2027-01-01",
       "country": "台灣",
-      "event": "無固定重大總經或上市櫃月營收公布",
-      "previous": "不以過期月營收或過期法說會代替當前事件",
-      "forecast": "下一批定期重點：月營收每月 10 日前；出口、外銷訂單、工業生產、景氣燈號依官方日程更新",
-      "importance": "中",
-      "impact": "本區只顯示當前視窗內真正值得追蹤的事件；若無事件，投資判讀改看資金面與市場價格反應"
+      "event": "2330 台積電 重大公司事件追蹤",
+      "previous": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+      "forecast": "事件評分 90；近72小時；優先檢查公司公告、法說會逐字稿、財報與財測/展望。",
+      "importance": "高",
+      "impact": "影響核心持股、AI/半導體供應鏈、法人資金與 Stock Radar 分層；來源：TradingView"
     },
     {
       "time": "每日收盤後",
       "country": "台灣",
       "event": "外資 / 投信 / 台指期 / 新台幣資金面更新",
-      "previous": "法人合計 -199.4 億; 外資台指期 -102,910 口（2026-12-31）; Put/Call 101.25%（2026-12-31）; USD/TWD 33.123",
+      "previous": "法人合計 -199.4 億; 外資台指期 待接資料源（未公布）; Put/Call 待接資料源（未公布）; USD/TWD 33.114",
       "forecast": "非未來事件；以每日收盤後實際資金流判讀",
       "importance": "高",
       "impact": "判斷權值股、電子股與 ETF 資金是否同向支持，與 72 小時事件分開解讀"

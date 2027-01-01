@@ -1,15 +1,10 @@
 {
-  "generated_at": "2027-01-01 05:25:55 Asia/Taipei",
-  "data_date": "2027-01-01",
+  "generated_at": "2027-01-02 05:56:10 Asia/Taipei",
+  "data_date": "2027-01-02",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "Generated market_summary history",
   "records": [
-    {
-      "date": "2026-11-17",
-      "score": 48,
-      "status": "黃燈警戒"
-    },
     {
       "date": "2026-11-18",
       "score": 46,
@@ -227,6 +222,11 @@
     },
     {
       "date": "2027-01-01",
+      "score": 50,
+      "status": "黃燈警戒"
+    },
+    {
+      "date": "2027-01-02",
       "score": 50,
       "status": "黃燈警戒"
     }

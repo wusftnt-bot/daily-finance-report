@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 05:25:55 Asia/Taipei",
-  "data_date": "2027-01-01",
+  "generated_at": "2027-01-02 05:56:10 Asia/Taipei",
+  "data_date": "2027-01-02",
   "timezone": "Asia/Taipei",
   "status": "ok",
   "source": "TWSE MI_INDEX / FinMind",
@@ -11,8 +11,8 @@
     "declining": 413,
     "unchanged": 126,
     "advance_decline_ratio": 1.35,
-    "new_20d_high": 185,
-    "new_20d_low": 35,
+    "new_20d_high": 184,
+    "new_20d_low": 37,
     "new_52w_high": null,
     "new_52w_low": null,
     "new_high_low_status": "partial_20d_connected_52w_pending"
